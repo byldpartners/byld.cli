@@ -180,6 +180,17 @@ Byld CLI is a wrapper around [create-better-t-stack](https://www.better-t-stack.
 
 We welcome contributions! Please feel free to submit issues or pull requests.
 
+## Releasing
+
+1. In the repo root, bump the version:
+
+   ```bash
+   npm version <patch|minor|major> --no-git-tag-version
+   ```
+
+2. Commit the `package.json` change in a pull request.
+3. When the pull request merges to `main`, the publish workflow publishes the new version to npm and pushes the `v<version>` tag.
+
 ## License
 
 MIT
